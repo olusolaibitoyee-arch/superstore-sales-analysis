@@ -26,6 +26,9 @@ Put caps on discounts. A clear maximum discount level would protect margin and s
 
 ## Files in this repository
 
-- `README.md` - this project write-up only.
+- `README.md` - this project write-up.
+- `SUPERSTORE SALES ANALYSIS DASHBOARD.pbix` - the original 2-page Power BI dashboard file for this project.
+- `SUPERSTORE SALES ANALYSIS SCREENSHOT.JPG` - a screenshot of the dashboard.
+- `SUPERSTORE SALES DATASET PRESENTATION SLIDES.pptx` - the presentation slides for this project.
 
-The original Power BI (.pbix) file is not included in this repository. This repository is a write-up of the work and its findings. It does not claim to contain the original dashboard file or data.
+No SQL file belongs to this project. Two SQL files found with the project files (a "SALES DATASET" analysis of a model-vehicle sample dataset) are about a different dataset and are deliberately not included here.
